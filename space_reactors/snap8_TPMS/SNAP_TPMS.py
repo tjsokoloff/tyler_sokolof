@@ -22,7 +22,7 @@ os.environ["TPMS_N_SUBINTERVALS"]  = "2"
 
 
 openmc.config['cross_sections'] = "/home/tjsok/TPMS/openmc-workshop/endfb-viii.1-hdf5/cross_sections.xml"
-r_fuel = 7
+r_fuel = 9
 fuel_diameter = 1.5 * r_fuel                 # diameter of fuel compacts (m)
 fuel_to_coolant_distance = 0.0146031       # distance between center of fuel compact and coolant channel (m)
 height = 0.3594877527127572       # SNAP height of the full core (m)
@@ -868,7 +868,7 @@ def SNAP_openmc(n_ax_zones, n_inactive, n_active, add_entropy_mesh=False):
     #### Settings ###
     settings = openmc.Settings()
     
-    settings.particles = 1500
+    settings.particles = 15000
     settings.inactive = 5
     settings.batches = 100
     settings.temperature['method'] = 'interpolation'
